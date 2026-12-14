@@ -4,7 +4,12 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{11
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{90F1714F-E461-4DEB-8553-172C23D883A2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalog.API", "Catalog.API\Catalog.API.csproj", "{1DC37951-ABB1-4B13-8C60-C4A836161621}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Catalog.API", "Services\Catalog\Catalog.API\Catalog.API.csproj", "{664CB975-567B-470F-BE08-79733F9F73A6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{55F8348B-07B1-4FEB-AF22-04E7B27D4B1F}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -13,12 +18,12 @@ Global
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{90F1714F-E461-4DEB-8553-172C23D883A2} = {1158047B-E322-4348-A378-7D0FB033D641}
-		{1DC37951-ABB1-4B13-8C60-C4A836161621} = {90F1714F-E461-4DEB-8553-172C23D883A2}
+		{664CB975-567B-470F-BE08-79733F9F73A6} = {90F1714F-E461-4DEB-8553-172C23D883A2}
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{1DC37951-ABB1-4B13-8C60-C4A836161621}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{1DC37951-ABB1-4B13-8C60-C4A836161621}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{1DC37951-ABB1-4B13-8C60-C4A836161621}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{1DC37951-ABB1-4B13-8C60-C4A836161621}.Release|Any CPU.Build.0 = Release|Any CPU
+		{664CB975-567B-470F-BE08-79733F9F73A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{664CB975-567B-470F-BE08-79733F9F73A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{664CB975-567B-470F-BE08-79733F9F73A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{664CB975-567B-470F-BE08-79733F9F73A6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
