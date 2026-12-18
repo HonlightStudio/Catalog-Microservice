@@ -17,4 +17,8 @@
       <ProjectReference Include="..\..\..\BuldingBlocks\BuildingBlocks\BuildingBlocks.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Marten" Version="10.4.0" />
+    </ItemGroup>
+
 </Project>
